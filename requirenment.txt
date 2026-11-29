@@ -1,5 +1,6 @@
 
 streamlit
-joblib
+joblib==1.5.2
 scikit-learn
 nltk
+
