@@ -2,7 +2,6 @@
 import streamlit as st
 import joblib
 import re
-import nltk
 from nltk.corpus import stopwords
 
 # Page settings
@@ -22,8 +21,6 @@ def load_files():
 model, tfidf = load_files()
 
 # Text preprocessing
-nltk.download("stopwords", quiet=True)
-
 stop_words = set(stopwords.words("english"))
 stop_words = stop_words - {"not", "no", "nor", "never"}
 
