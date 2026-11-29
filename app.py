@@ -14,8 +14,8 @@ st.set_page_config(
 # Load trained model and TF-IDF vectorizer
 @st.cache_resource
 def load_files():
-    model = joblib.load("saved_model/best_sentiment_model.joblib")
-    vectorizer = joblib.load("saved_model/tfidf_vectorizer.joblib")
+    model = joblib.load("best_sentiment_model.joblib")
+    vectorizer = joblib.load("tfidf_vectorizer.joblib")
     return model, vectorizer
 
 model, tfidf = load_files()
